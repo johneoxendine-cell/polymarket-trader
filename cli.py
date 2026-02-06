@@ -280,10 +280,10 @@ Examples:
     backtest_parser.add_argument("--capital", type=float, default=10000)
     backtest_parser.add_argument("--min-strength", choices=["weak", "moderate", "strong", "very_strong"], default="moderate")
     backtest_parser.add_argument("--min-confidence", type=float, default=0.55)
-    backtest_parser.add_argument("--position-size", type=float, default=5, help="Position size %")
+    backtest_parser.add_argument("--position-size", type=float, default=5, help="Position size %%")
     backtest_parser.add_argument("--kelly", action="store_true", help="Use Kelly sizing")
-    backtest_parser.add_argument("--stop-loss", type=float, default=25, help="Stop loss %")
-    backtest_parser.add_argument("--take-profit", type=float, default=50, help="Take profit %")
+    backtest_parser.add_argument("--stop-loss", type=float, default=25, help="Stop loss %%")
+    backtest_parser.add_argument("--take-profit", type=float, default=50, help="Take profit %%")
     backtest_parser.add_argument("--verbose", "-v", action="store_true")
     backtest_parser.add_argument("--force", action="store_true", help="Run even with little data")
     
